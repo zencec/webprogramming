@@ -13,11 +13,11 @@
 <?php
 if (isset($_POST['submit'])) { 
     $num = (int)$_POST['num'];
-$f=1;
-    for(int $i = 1;$i<=$num;$i++)
-{
-$f = $f*$i;
-}
+    $f=1;
+    for($i = 1;$i<=$num;$i++)
+    {
+        $f = $f*$i;
+     }
 echo "Factorial of $n is $f";
 }
 ?>
